@@ -2,20 +2,23 @@
  {
   "id": 0,
   "url": "https://www.ac-illust.com/",
-  "ok": true,
-  "status": 503
+  "ok": false,
+  "status": 503,
+  "error": "blocked: サービス停止のお知らせ | ACworks"
  },
  {
   "id": 1,
   "url": "https://www.silhouette-ac.com/",
-  "ok": true,
-  "status": 503
+  "ok": false,
+  "status": 503,
+  "error": "blocked: サービス停止のお知らせ | ACworks"
  },
  {
   "id": 2,
   "url": "https://www.photo-ac.com/",
-  "ok": true,
-  "status": 403
+  "ok": false,
+  "status": 403,
+  "error": "blocked: ERROR: The request could not be satisfied"
  },
  {
   "id": 4,
@@ -32,14 +35,16 @@
  {
   "id": 6,
   "url": "https://www.vidsplay.com/",
-  "ok": true,
-  "status": 403
+  "ok": false,
+  "status": 403,
+  "error": "blocked: しばらくお待ちください..."
  },
  {
   "id": 7,
   "url": "https://pixabay.com/",
-  "ok": true,
-  "status": 403
+  "ok": false,
+  "status": 403,
+  "error": "blocked: しばらくお待ちください..."
  },
  {
   "id": 8,
@@ -104,8 +109,9 @@
  {
   "id": 18,
   "url": "https://www.irasutoya.com",
-  "ok": true,
-  "status": 429
+  "ok": false,
+  "status": 429,
+  "error": "blocked: https://www.irasutoya.com/"
  },
  {
   "id": 19,
@@ -128,8 +134,8 @@
  {
   "id": 22,
   "url": "https://japaclip.com/",
-  "ok": false,
-  "error": "page.screenshot: Timeout 30000ms exceeded."
+  "ok": true,
+  "status": 200
  },
  {
   "id": 23,
@@ -338,14 +344,16 @@
  {
   "id": 59,
   "url": "https://unsplash.com/",
-  "ok": true,
-  "status": 401
+  "ok": false,
+  "status": 401,
+  "error": "blocked: unsplash.comにアクセスする前にブラウザを確認しています"
  },
  {
   "id": 60,
   "url": "https://www.pexels.com/ja-jp/",
-  "ok": true,
-  "status": 403
+  "ok": false,
+  "status": 403,
+  "error": "blocked: しばらくお待ちください..."
  },
  {
   "id": 61,
@@ -362,8 +370,9 @@
  {
   "id": 63,
   "url": "https://girlydrop.com/",
-  "ok": true,
-  "status": 403
+  "ok": false,
+  "status": 403,
+  "error": "blocked: しばらくお待ちください..."
  },
  {
   "id": 64,
@@ -386,8 +395,9 @@
  {
   "id": 67,
   "url": "https://www.foodiesfeed.com/",
-  "ok": true,
-  "status": 403
+  "ok": false,
+  "status": 403,
+  "error": "blocked: しばらくお待ちください..."
  },
  {
   "id": 68,
@@ -404,26 +414,30 @@
  {
   "id": 70,
   "url": "https://www.canva.com/ja_jp/",
-  "ok": true,
-  "status": 403
+  "ok": false,
+  "status": 403,
+  "error": "blocked: しばらくお待ちください..."
  },
  {
   "id": 71,
   "url": "https://stock.adobe.com/jp/",
-  "ok": true,
-  "status": 403
+  "ok": false,
+  "status": 403,
+  "error": "blocked: adobe.com"
  },
  {
   "id": 72,
   "url": "https://video-ac.com/",
-  "ok": true,
-  "status": 405
+  "ok": false,
+  "status": 405,
+  "error": "blocked: Let's confirm you are human"
  },
  {
   "id": 73,
   "url": "https://undraw.co/",
-  "ok": true,
-  "status": 403
+  "ok": false,
+  "status": 403,
+  "error": "blocked: しばらくお待ちください..."
  },
  {
   "id": 74,
@@ -458,8 +472,9 @@
  {
   "id": 79,
   "url": "https://girlysozai.com/",
-  "ok": true,
-  "status": 200
+  "ok": false,
+  "status": 200,
+  "error": "blocked: ガーリー素材"
  },
  {
   "id": 80,
@@ -488,8 +503,9 @@
  {
   "id": 84,
   "url": "https://jp.freepik.com/",
-  "ok": true,
-  "status": 403
+  "ok": false,
+  "status": 403,
+  "error": "blocked: That request didn't go through. Our security filter flagged "
  },
  {
   "id": 85,
@@ -506,14 +522,16 @@
  {
   "id": 87,
   "url": "https://www.flaticon.com/",
-  "ok": true,
-  "status": 403
+  "ok": false,
+  "status": 403,
+  "error": "blocked: That request didn't go through. Our security filter flagged "
  },
  {
   "id": 88,
   "url": "https://iconmonstr.com/",
-  "ok": true,
-  "status": 403
+  "ok": false,
+  "status": 403,
+  "error": "blocked: しばらくお待ちください..."
  },
  {
   "id": 89,
@@ -572,8 +590,9 @@
  {
   "id": 98,
   "url": "https://www.zapsplat.com/",
-  "ok": true,
-  "status": 403
+  "ok": false,
+  "status": 403,
+  "error": "blocked: しばらくお待ちください..."
  },
  {
   "id": 99,
@@ -602,8 +621,9 @@
  {
   "id": 103,
   "url": "https://coolors.co/",
-  "ok": true,
-  "status": 403
+  "ok": false,
+  "status": 403,
+  "error": "blocked: しばらくお待ちください..."
  },
  {
   "id": 104,
@@ -614,8 +634,9 @@
  {
   "id": 105,
   "url": "https://colorhunt.co/",
-  "ok": true,
-  "status": 403
+  "ok": false,
+  "status": 403,
+  "error": "blocked: しばらくお待ちください..."
  },
  {
   "id": 106,
@@ -637,15 +658,16 @@
  },
  {
   "id": 109,
-  "url": "https://flode-design.com/",
-  "ok": false,
-  "error": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://flode-design.com/"
+  "url": "http://flode-design.com/",
+  "ok": true,
+  "status": 200
  },
  {
   "id": 110,
   "url": "https://www.photock.jp/",
-  "ok": true,
-  "status": 403
+  "ok": false,
+  "status": 403,
+  "error": "blocked: しばらくお待ちください..."
  },
  {
   "id": 111,
@@ -686,8 +708,9 @@
  {
   "id": 117,
   "url": "https://otologic.jp/",
-  "ok": true,
-  "status": 403
+  "ok": false,
+  "status": 403,
+  "error": "blocked: しばらくお待ちください..."
  },
  {
   "id": 118,
